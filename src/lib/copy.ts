@@ -1,15 +1,16 @@
 export const APP_URL = "https://app.axnest.com";
 
-export const LANGS = ["en", "es", "de", "fi"] as const;
+export const LANGS = ["en", "es", "fr", "de", "fi"] as const;
 export type Lang = (typeof LANGS)[number];
 
 export function isLang(value: unknown): value is Lang {
-  return value === "en" || value === "es" || value === "de" || value === "fi";
+  return value === "en" || value === "es" || value === "fr" || value === "de" || value === "fi";
 }
 
 export const LANG_NAME: Record<Lang, string> = {
   en: "English",
   es: "Español",
+  fr: "Français",
   de: "Deutsch",
   fi: "Suomi",
 };
@@ -119,6 +120,49 @@ export const copy: Record<Lang, Copy> = {
     cloud:
       "Diseñado para uso profesional. AXNEST funciona en la nube de UpCloud con hardware AMD.",
     close: "AXNEST ayuda a cotizar lo que se va a producir y a producir lo que se ha cotizado.",
+  },
+  fr: {
+    metaTitle: "AXNEST — imbrication industrielle, de la vente à la production",
+    metaDescription:
+      "AXNEST est un logiciel d’imbrication industrielle facile à utiliser, conçu pour toute l’organisation. Les équipes commerciales et la production utilisent les mêmes pièces, données matière et plans de découpe.",
+    openApp: "Ouvrir AXNEST",
+    skipLink: "Aller au contenu",
+    languageLabel: "Langue",
+    workflowLabel: "Un flux de travail. Des données partagées.",
+    hostingLabel: "Hébergement",
+    newTab: "Ouvre l’application AXNEST dans un nouvel onglet",
+    mark: "Imbrication industrielle",
+    title: "AXNEST – imbrication industrielle, de la vente à la production",
+    lead: "Logiciel d’imbrication pour toute l’organisation. Les services commerciaux, les équipes projets et la production utilisent les mêmes pièces, matériaux et plans de découpe.",
+    sections: [
+      {
+        heading: "Préparer les pièces",
+        paragraphs: [
+          "L’import assisté par l’IA extrait les dimensions des demandes de devis et crée des pièces dans la bibliothèque. Vérifiez les données importées avant l’imbrication ou la production. Le nettoyage et la réparation automatiques préparent les fichiers DXF et les autres formats vectoriels pris en charge à l’imbrication. Les pièces peuvent aussi être dessinées, définies ou sélectionnées dans des bibliothèques de pièces standard.",
+        ],
+      },
+      {
+        heading: "Calculer les coûts à partir du placement réel",
+        paragraphs: [
+          "Imbriquez les pièces avant d’établir le prix. Les besoins en matière sont ainsi calculés à partir du placement réel, et pas seulement de la surface des pièces. Le calcul des coûts et les devis reposent sur un plan de fabrication.",
+        ],
+      },
+      {
+        heading: "Le même plan en production",
+        paragraphs: [
+          "Le même placement est transmis à la production. Cela aide à maintenir la consommation de matière au niveau prévu dans le devis et réduit le risque que des pertes de matière imprévues diminuent la marge. La production reçoit le plan sur lequel le prix a été établi.",
+        ],
+      },
+      {
+        heading: "Pièces et données de projet partagées",
+        paragraphs: [
+          "AXNEST fournit aux services commerciaux, aux équipes projets et à la production une base de travail commune. Les pièces et bibliothèques enregistrées peuvent être réutilisées, ce qui réduit les tâches en double et facilite le passage du devis à la fabrication.",
+        ],
+      },
+    ],
+    cloud:
+      "Conçu pour un usage professionnel. AXNEST fonctionne dans le cloud sur UpCloud avec du matériel AMD.",
+    close: "AXNEST vous aide à chiffrer ce que vous prévoyez de fabriquer et à fabriquer ce que vous avez chiffré.",
   },
   de: {
     metaTitle: "AXNEST — industrielle Verschachtelung vom Vertrieb bis zur Fertigung",

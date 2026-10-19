@@ -26,7 +26,7 @@ try {
   }
   const { copy, LANGS } = await import(pathToFileURL(join(temporary, 'copy.mjs')));
   const { SiteView } = await import(pathToFileURL(join(temporary, 'view.mjs')));
-  const filenames = { en: 'index.html', fi: 'fi.html', es: 'es.html', de: 'de.html' };
+  const filenames = { en: 'index.html', fi: 'fi.html', es: 'es.html', fr: 'fr.html', de: 'de.html' };
   await mkdir(join(out, 'fonts'), { recursive: true });
   await mkdir(join(out, 'partners'), { recursive: true });
   const css = (await readFile(join(root, 'src/styles.css'), 'utf8'))
@@ -76,7 +76,7 @@ ${alternates}
   await copyFile(join(root, 'scripts/static-client.js'), join(out, 'app.js'));
   await writeFile(join(out, '.nojekyll'), '');
   await writeFile(join(out, 'CNAME'), 'axnest.com\n');
-  console.log('Static export: github-pages/ — four complete language pages, no framework JavaScript.');
+  console.log('Static export: github-pages/ — five complete language pages, no framework JavaScript.');
 } finally {
   await rm(temporary, { recursive: true, force: true });
 }

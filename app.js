@@ -1,7 +1,7 @@
 /* Optional language preference and visibility pause; the page works without JS. */
 (() => {
   'use strict';
-  const pages = { en: 'index.html', es: 'es.html', de: 'de.html', fi: 'fi.html' };
+  const pages = { en: 'index.html', es: 'es.html', fr: 'fr.html', de: 'de.html', fi: 'fi.html' };
   const isLang = (value) => Object.prototype.hasOwnProperty.call(pages, value);
   const current = document.documentElement.lang;
   const url = new URL(window.location.href);
