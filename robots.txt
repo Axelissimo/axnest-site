@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://axnest.com/sitemap.xml

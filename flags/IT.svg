@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 3.75 27 19.5"><metadata>Flag artwork by Twitter, Inc. and other contributors, Twemoji 14.0.1. Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://github.com/twitter/twemoji. The flag shapes have been collected into a sprite.</metadata>
+  <g id="IT">
+<g>
+<path d="M27 20.25C27 21.906 25.656 23.25 24 23.25H18V3.75H24C25.656 3.75 27 5.094 27 6.75ZM27 20.25" fill="#ce2b37" />
+<path d="M3 3.75C1.344 3.75 0 5.094 0 6.75V20.25C0 21.906 1.344 23.25 3 23.25H9V3.75ZM3 3.75" fill="#009246" />
+<path d="M9 3.75H18V23.25H9Z" fill="#eeeeee" />
+</g>
+  </g>
+  </svg>

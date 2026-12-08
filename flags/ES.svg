@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 3.75 27 19.5"><metadata>Flag artwork by Twitter, Inc. and other contributors, Twemoji 14.0.1. Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://github.com/twitter/twemoji. The flag shapes have been collected into a sprite.</metadata>
+  <g id="ES">
+<g>
+<path d="M27 20.25C27 21.906 25.656 23.25 24 23.25H3C1.344 23.25 0 21.906 0 20.25V6.75C0 5.094 1.344 3.75 3 3.75H24C25.656 3.75 27 5.094 27 6.75ZM27 20.25" fill="#c60a1d" />
+<path d="M0 9H27V18H0Z" fill="#ffc400" />
+<path d="M6.75 12.75V15C6.75 16.242 7.758 17.25 9 17.25 10.242 17.25 11.25 16.242 11.25 15V12.75ZM6.75 12.75" fill="#ea596e" />
+<path d="M9 12H11.25V14.25H9Z" fill="#f4a2b2" />
+<path d="M6.75 12H9V14.25H6.75Z" fill="#dd2e44" />
+<path d="M11.25 10.875C11.25 11.496 10.242 12 9 12 7.758 12 6.75 11.496 6.75 10.875 6.75 10.254 7.758 9.75 9 9.75 10.242 9.75 11.25 10.254 11.25 10.875ZM11.25 10.875" fill="#ea596e" />
+<path d="M11.25 10.312C11.25 10.625 10.242 10.875 9 10.875 7.758 10.875 6.75 10.625 6.75 10.312 6.75 10 7.758 9.75 9 9.75 10.242 9.75 11.25 10 11.25 10.312ZM11.25 10.312" fill="#ffac33" />
+<path d="M5.25 12H6V17.25H5.25ZM12 12H12.75V17.25H12ZM12 12" fill="#99aab5" />
+<path d="M4.5 16.5H6.75V17.25H4.5ZM11.25 16.5H13.5V17.25H11.25ZM5.25 11.25H6V12H5.25ZM12 11.25H12.75V12H12ZM12 11.25" fill="#66757f" />
+</g>
+  </g>
+  </svg>
